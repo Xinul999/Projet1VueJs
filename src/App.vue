@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import Header from "@/_components/header/Header.vue";
+import Header from "@/components/header/Header.vue";
 </script>
 
 <template>
@@ -9,7 +9,6 @@ import Header from "@/_components/header/Header.vue";
   </main>
 </template>
 
-<style scoped>
-
+<style scoped src="./assets/style.css">
 
 </style>
