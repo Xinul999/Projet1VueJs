@@ -20,7 +20,11 @@ export const useProductStore = defineStore("productsStore", {
     getters: {
         getProducts: (state): ProductInterface[] => {
             return state.productsStore;
+        },
+        counterSelected:(state): number => {
+            return state.productsStore.filter(p => p.selected).length;
         }
+
     }
 })
 

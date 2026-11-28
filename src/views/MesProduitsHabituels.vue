@@ -7,13 +7,13 @@ import Product from "@/components/produit/Product.vue";
 const store = useProductStore()
 
 const actionProduct = (product: ProductInterface) => {
-  console.log(`Action toggle product ${product}`);
+  //console.log(`Action toggle product ${product}`);
   store.toggleProducts(product.id);
 }
 </script>
 
 <template>
-  <h2>Mes produits habituels</h2>
+  <h2>Mes produits habituels </h2>
   <ul>
     <li v-for="product in store.productsStore" :key="product.id" >
       <Product v-if="product.selected" :product="product" @click="actionProduct(product)">
