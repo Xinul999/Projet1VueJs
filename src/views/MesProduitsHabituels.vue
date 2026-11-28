@@ -7,7 +7,6 @@ import Product from "@/components/produit/Product.vue";
 const store = useProductStore()
 
 const actionProduct = (product: ProductInterface) => {
-  //console.log(`Action toggle product ${product}`);
   store.toggleProducts(product.id);
 }
 </script>
