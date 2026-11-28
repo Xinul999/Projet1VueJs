@@ -6,9 +6,15 @@ import type {ProductInterface} from "@/types/ProductInterface.ts";
 
 const store = useProductStore();
 
-const upProductUpdate = (product: ProductInterface) => {}
-const downProductUpdate = (product: ProductInterface) => {}
-const deleteProduct = (product: ProductInterface) => {}
+const upProductUpdate = (product: ProductInterface) => {
+  store.upProduct(product.id);
+}
+const downProductUpdate = (product: ProductInterface) => {
+  store.downProduct(product.id);
+}
+const deleteProduct = (product: ProductInterface) => {
+  store.deleteProduct(product.id);
+}
 
 </script>
 

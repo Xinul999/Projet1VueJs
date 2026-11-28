@@ -14,8 +14,33 @@ export const useProductStore = defineStore("productsStore", {
                 findProduct.selected = !findProduct.selected;
             }
         },
-        upProduct(id: number): void {},
-        downProduct(id: number) {}
+        upProduct(id: number): void {
+            const findProduct: ProductInterface|undefined = this.productsStore.find(p => p.id === id);
+            if (findProduct) {
+                const index = this.productsStore.indexOf(findProduct);
+                if (index > 0) {
+                    this.productsStore.splice(index, 1);
+                    this.productsStore.splice(index - 1, 0, findProduct);
+                }
+            }
+        },
+        downProduct(id: number) {
+            const findProduct: ProductInterface|undefined = this.productsStore.find(p => p.id === id);
+            if (findProduct) {
+                const index = this.productsStore.indexOf(findProduct);
+                if (index < this.productsStore.length - 1) {
+                    this.productsStore.splice(index, 1);
+                    this.productsStore.splice(index + 1, 0, findProduct);
+                }
+            }
+        },
+        deleteProduct(id: number) {
+            const findProduct: ProductInterface|undefined = this.productsStore.find(p => p.id === id);
+            if (findProduct) {
+                const index = this.productsStore.indexOf(findProduct);
+                this.productsStore.splice(index, 1);
+            }
+        }
     },
     getters: {
         getProducts: (state): ProductInterface[] => {

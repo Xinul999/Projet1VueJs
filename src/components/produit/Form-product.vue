@@ -4,7 +4,6 @@ import {reactive, ref} from "vue";
 const product = reactive({
   data: ''
 });
-const texterror = ref([]);
 
 const nonumber = (input: string) => {
   const reg = new RegExp("\d+");
