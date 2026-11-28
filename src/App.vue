@@ -8,7 +8,3 @@ import Header from "@/components/header/Header.vue";
     <RouterView />
   </main>
 </template>
-
-<style scoped src="./assets/style.css">
-
-</style>

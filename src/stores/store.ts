@@ -1,19 +1,28 @@
-import { reactive } from "vue";
 import modelProduit from "@/data/data.json";
-import type { Produit } from "@/types/produit";
+import type { Product } from "@/types/product";
+import { defineStore } from 'pinia'
+import {reactive} from "vue";
 
-const mapProduit: Produit[] = modelProduit.map(p  => ({...p, selectionne: false}));
-export const store = reactive({
-    produits: mapProduit,
+export const useProductStore = defineStore("productsStore", {
 
-    toogleSelection(id: number): void {
-        const findProduit : Produit|undefined = this.produits.find(p => p.id === id);
-        if(findProduit) {
-            findProduit.selectionne = !findProduit.selectionne
-        }
+    state: () => ({
+        productsStore: modelProduit.map(p => ({...p, selected: false})) as Product[]
+    }),
+    actions: {
+        toggleProducts(id: number) {
+            const findProduct: Product|undefined = this.productsStore.find(p => p.id === id);
+            if (findProduct) {
+                findProduct.selected = !findProduct.selected;
+            }
+        },
+        upProduct(id: number): void {},
+        downProduct(id: number) {}
     },
+    getters: {
+        getProducts: (state): Product[] => {
+            return state.productsStore;
+        }
+    }
+})
 
-    MonterProduit(id: number): void {},
-    DecendreProduit(id: number): void {}
 
-});

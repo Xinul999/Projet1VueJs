@@ -1,1 +1,23 @@
 https://cours.brosseau.ovh/tp/vuejs3/routeur.html
+https://laconsole.dev/formations/vue/pinia
+Revoir la partie mobile first :
+https://grafikart.fr/tutoriels/responsive-mobile-first-550
+https://laconsole.dev/formations/css/media-queries
+
+
+
+Modal box pour la 3 vue modification pour l'edition du produit a modifier.
+Ajout le crayon pour l'edition. (3 eme vue)
+
+Pour le media query dans les composants sinon sytle.css
+
+Librairie de composant (bulma tabs)
+
+
+/**
+ * Pinia state, get, action
+ * Creation des actions
+ * 1 storage par composant store produit
+ * Recuperation des donner (data) a injecter
+ * Les actions CRUD onclick, toogle, action onclick
+ */
