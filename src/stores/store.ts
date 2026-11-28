@@ -1,7 +1,6 @@
 import modelProduit from "@/data/data.json";
 import type { Product } from "@/types/product";
 import { defineStore } from 'pinia'
-import {reactive} from "vue";
 
 export const useProductStore = defineStore("productsStore", {
 
