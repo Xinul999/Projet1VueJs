@@ -1,15 +1,15 @@
 import modelProduit from "@/data/data.json";
-import type { Product } from "@/types/product";
+import type {ProductInterface} from "@/types/ProductInterface.ts";
 import { defineStore } from 'pinia'
 
 export const useProductStore = defineStore("productsStore", {
 
     state: () => ({
-        productsStore: modelProduit.map(p => ({...p, selected: false})) as Product[]
+        productsStore: modelProduit.map(p => ({...p, selected: false})) as ProductInterface[]
     }),
     actions: {
         toggleProducts(id: number) {
-            const findProduct: Product|undefined = this.productsStore.find(p => p.id === id);
+            const findProduct: ProductInterface|undefined = this.productsStore.find(p => p.id === id);
             if (findProduct) {
                 findProduct.selected = !findProduct.selected;
             }
@@ -18,7 +18,7 @@ export const useProductStore = defineStore("productsStore", {
         downProduct(id: number) {}
     },
     getters: {
-        getProducts: (state): Product[] => {
+        getProducts: (state): ProductInterface[] => {
             return state.productsStore;
         }
     }
