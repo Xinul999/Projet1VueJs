@@ -47,3 +47,41 @@
     }
 
 }
+
+header {
+    color: white;
+    background-color: var(--color-secondary);
+
+    h1{
+        display: flex;
+        align-items: center;
+        font-size: 1.8rem;
+        gap: 1rem;
+        padding-block: 0.8rem;
+        margin-inline: 0.8rem;
+    }
+
+    nav {
+       padding-block-end: 0.8rem;
+        ul{
+            display: flex;
+            justify-content: space-between;
+            margin-inline: 0.8rem;
+            li{
+                padding: 0.65rem;
+            }
+            li:has(.router-link-active),
+            li:has(.router-link-exact-active) {
+                background-color: var(--color-bg);
+                border-radius: 0.5rem;
+            }
+            a {
+                text-decoration: none;
+                color: white;
+            }
+            .mobile-hidden{
+                display: none;
+            }
+        }
+    }
+}

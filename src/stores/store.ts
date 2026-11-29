@@ -34,12 +34,19 @@ export const useProductStore = defineStore("productsStore", {
                 }
             }
         },
-        deleteProduct(id: number) {
+        deleteProduct(id: number): void {
             const findProduct: ProductInterface|undefined = this.productsStore.find(p => p.id === id);
             if (findProduct) {
                 const index = this.productsStore.indexOf(findProduct);
                 this.productsStore.splice(index, 1);
             }
+        },
+        duplicateData(strData: string): boolean {
+            return this.productsStore.some(p => {
+                if(p.name.toLowerCase() === strData.toLowerCase()){
+                    return true;
+                }
+            });
         }
     },
     getters: {
@@ -49,7 +56,6 @@ export const useProductStore = defineStore("productsStore", {
         counterSelected:(state): number => {
             return state.productsStore.filter(p => p.selected).length;
         }
-
     }
 })
 
