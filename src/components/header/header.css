@@ -1,4 +1,4 @@
-@media (width <= 768px) {
+@media (width <= 48rem) {
     header{
         color: white;
         background-color: var(--color-secondary);
@@ -11,6 +11,10 @@
             gap: 1rem;
             padding-block: 0.8rem;
             margin-inline: 0.8rem;
+            svg{
+                width: 1.7rem;
+                height: 1.7rem;
+            }
         }
         nav {
             ul {
@@ -30,6 +34,7 @@
 
                 a {
                     text-decoration: none;
+                    font-size: 1rem;
                     color: white;
                 }
 
@@ -47,40 +52,51 @@
     }
 
 }
+@media (width > 48rem) {
+    header {
+        color: white;
+        background-color: var(--color-secondary);
 
-header {
-    color: white;
-    background-color: var(--color-secondary);
-
-    h1{
-        display: flex;
-        align-items: center;
-        font-size: 1.8rem;
-        gap: 1rem;
-        padding-block: 0.8rem;
-        margin-inline: 0.8rem;
-    }
-
-    nav {
-       padding-block-end: 0.8rem;
-        ul{
+        h1 {
             display: flex;
-            justify-content: space-between;
+            align-items: center;
+            font-size: 1.8rem;
+            gap: 1rem;
+            padding-block: 0.8rem;
             margin-inline: 0.8rem;
-            li{
-                padding: 0.65rem;
+            svg{
+                width: 2.2rem;
+                height: 2.2rem;
             }
-            li:has(.router-link-active),
-            li:has(.router-link-exact-active) {
-                background-color: var(--color-bg);
-                border-radius: 0.5rem;
-            }
-            a {
-                text-decoration: none;
-                color: white;
-            }
-            .mobile-hidden{
-                display: none;
+        }
+
+        nav {
+            padding-block-end: 0.8rem;
+
+            ul {
+                display: flex;
+                justify-content: space-between;
+                margin-inline: 0.8rem;
+
+                li {
+                    padding: 0.65rem;
+                }
+
+                li:has(.router-link-active),
+                li:has(.router-link-exact-active) {
+                    background-color: var(--color-bg);
+                    border-radius: 0.5rem;
+                }
+
+                a {
+                    text-decoration: none;
+                    font-size: 1.2rem;
+                    color: white;
+                }
+
+                .mobile-hidden {
+                    display: none;
+                }
             }
         }
     }

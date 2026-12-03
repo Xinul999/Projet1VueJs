@@ -1,62 +1,133 @@
-form {
-    --size-min: 2.2rem;
-    --size-container: 12rem;
-    .form-group {
-        display: flex;
-        justify-content: space-between;
-        gap: 1rem;
+@media (width <= 48rem) {
+    form {
+        --size-min: 2.2rem;
+        --size-container: 12rem;
 
-        button {
+        .form-group {
             display: flex;
-            align-items: center;
-            justify-content: center;
-            width: 3rem;
-            min-height: var(--size-min);
-            appearance: none;
-            border: none;
-            border-radius: 0.4rem;
-            background-color: var(--color-secondary);
-            cursor: pointer;
+            justify-content: space-between;
+            gap: 1rem;
 
-            &:before, &:after {
-                display: block;
-                content: "";
-                width: 0.8rem;
-                height: 2px;
-                background-color: white;
+            button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 3rem;
+                min-height: var(--size-min);
+                appearance: none;
+                border: none;
+                border-radius: 0.4rem;
+                background-color: var(--color-secondary);
+                cursor: pointer;
+
+                &:before, &:after {
+                    display: block;
+                    content: "";
+                    width: 0.8rem;
+                    height: 2px;
+                    background-color: white;
+                }
+
+                &:before {
+                    transform: translate(50%, -50%);
+                }
+
+                &:after {
+                    rotate: -90deg;
+                    transform-origin: 0 0;
+                    transform: translate(-50%, -50%);
+                }
             }
 
-            &:before {
-                transform: translate(50%, -50%);
-            }
-
-            &:after {
-                rotate: -90deg;
-                transform-origin: 0 0;
-                transform: translate(-50%, -50%);
+            input {
+                background-color: var(--color-bg);
+                color: rgba(255 255 255 / 70%);
+                padding-inline: 0.5rem;
+                border-radius: 0.4rem;
+                min-height: var(--size-min);
+                min-width: var(--size-container);
+                font-size: 1rem;
             }
         }
 
-        input {
-            background-color: var(--color-bg);
-            color: rgba(255 255 255 / 70%);
-            padding-inline: 0.5rem;
+        #error {
+            --color-error: red;
+            color: var(--color-error);
+            font-size: 0.85rem;
+            margin-block: 0.5rem;
+            padding: .4rem;
+            max-width: var(--size-container);
+            border: 1px solid var(--color-error);
             border-radius: 0.4rem;
-            min-height: var(--size-min);
-            min-width: var(--size-container);
+
         }
-    }
-
-    #error {
-        --color-error: red;
-        color: var(--color-error);
-        font-size: 0.85rem;
-        margin-block: 0.5rem;
-        padding: .4rem;
-        max-width: 12rem;
-        border: 1px solid var(--color-error);
-        border-radius: 0.4rem;
 
     }
+}
 
+@media (width > 48rem) {
+    form {
+        --size-min: 3rem;
+        --size-container: 16rem;
+
+        .form-group {
+            display: flex;
+            justify-content: space-between;
+            gap: 1rem;
+
+            button {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                width: 4rem;
+                min-height: var(--size-min);
+                appearance: none;
+                border: none;
+                border-radius: 0.4rem;
+                background-color: var(--color-secondary);
+                cursor: pointer;
+
+                &:before, &:after {
+                    display: block;
+                    content: "";
+                    width: 0.8rem;
+                    height: 2px;
+                    background-color: white;
+                }
+
+                &:before {
+                    transform: translate(50%, -50%);
+                }
+
+                &:after {
+                    rotate: -90deg;
+                    transform-origin: 0 0;
+                    transform: translate(-50%, -50%);
+                }
+            }
+
+            input {
+                background-color: var(--color-bg);
+                color: rgba(255 255 255 / 70%);
+                padding-inline: 0.5rem;
+                border-radius: 0.4rem;
+                min-height: var(--size-min);
+                min-width: var(--size-container);
+                font-size: 1.2rem;
+            }
+        }
+
+        #error {
+            --color-error: red;
+            color: var(--color-error);
+            font-size: 0.85rem;
+            margin-block: 0.5rem;
+            padding: .4rem;
+            max-width: var(--size-container);
+            border: 1px solid var(--color-error);
+            border-radius: 0.4rem;
+
+        }
+
+    }
 }

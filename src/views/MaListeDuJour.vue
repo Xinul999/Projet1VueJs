@@ -27,7 +27,7 @@ const actionBuyProduct = (product: ProductInterface) => {
 </template>
 
 <style scoped>
-@media (width <= 768px) {
+@media (width <= 48rem) {
   h2 {
     margin-block: 1rem;
     margin-inline: 0.8rem;
@@ -42,5 +42,26 @@ const actionBuyProduct = (product: ProductInterface) => {
       margin-block: 0.65rem;
     }
   }
+}
+
+@media (width > 48rem) {
+  h2 {
+    font-size: 1.4rem;
+    color: white;
+    margin-block: 0.8rem;
+  }
+
+    ul {
+
+      li {
+        margin-block: 0.85rem;
+        a {
+          font-size: 1.2rem;
+        }
+      }
+
+  }
+
+
 }
 </style>

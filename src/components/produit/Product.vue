@@ -9,7 +9,7 @@
 </template>
 
 <style scoped>
-@media (width <= 768px) {
+@media (width <= 48rem) {
   :slotted(.commun-product-to-find),
   :slotted(.arrow-up),
   :slotted(.arrow-down),
@@ -49,6 +49,30 @@ div {
   :slotted(.commun-product-to-find){
     color: var(--selected);
   }
+  :slotted(.arrow-up),
+  :slotted(.arrow-down){
+    color: white;
+  }
+  :slotted(.bin){
+    fill: rgba(255 100 100 / 100%);
+  }
 
+}
+
+@media (width > 48rem) {
+  :slotted(.commun-product-to-find),
+  :slotted(.arrow-up),
+  :slotted(.arrow-down),
+  :slotted(.bin){
+    width: 2rem; /* 32 px*/
+    height: 2rem;
+    cursor: pointer;
+  }
+  :slotted(.basket){
+    width: 2.375rem; /*38 px*/
+    height: 2.375rem;
+    color: rgba(255 255 255 / 40%);
+    cursor: pointer;
+  }
 }
 </style>
