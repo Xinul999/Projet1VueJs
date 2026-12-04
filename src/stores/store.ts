@@ -1,6 +1,7 @@
 import modelProduit from "@/data/data.json";
 import type {ProductInterface} from "@/types/ProductInterface.ts";
 import { defineStore } from 'pinia'
+import type {Product} from "@/class/Product.ts";
 
 export const useProductStore = defineStore("productsStore", {
 
@@ -55,6 +56,9 @@ export const useProductStore = defineStore("productsStore", {
         },
         counterSelected:(state): number => {
             return state.productsStore.filter(p => p.selected).length;
+        },
+        getSelected: (state): ProductInterface[] => {
+            return state.productsStore.filter(p => p.selected);
         }
     }
 })
