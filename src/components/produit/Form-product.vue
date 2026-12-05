@@ -1,12 +1,19 @@
 <script setup lang="ts">
 import {reactive} from "vue";
-import {useProductStore} from "@/stores/store.ts";
+import type {ProductInterface} from "@/types/ProductInterface.ts";
 
-const store = useProductStore();
-const product = reactive({
+const productData = defineProps<{
+  products: ProductInterface[]
+}>()
+
+const info = reactive({
   data: '',
   error: ''
-});
+})
+
+const emitEvent = defineEmits<{
+  addProduct: [input: string]
+}>()
 
 const nonumber = (input: string) => {
   const reg = new RegExp("\\d+");
@@ -22,12 +29,13 @@ const emptyStr = (input: string) => {
 }
 
 const duplicateData = (input: string) => {
-  return store.duplicateData(input);
+  return productData.products.some(product => product.name.toLowerCase() === input.toLowerCase())
 }
 
 const addNewProduct = (input: string) => {
-  store.addProduct(input);
+  emitEvent('addProduct', input);
 }
+
 const manageError = (input: string) => {
   if(nonumber(input)){
     return 'Pas de nombre';
@@ -40,22 +48,20 @@ const manageError = (input: string) => {
   }
 }
 const changeInput = (input: string) => {
-  product.error = manageError(input);
-  console.log("ChangeInput");
+  info.error = manageError(input);
 }
-const submitForm = async () => {
-  if(emptyStr(product.data.trim())){
-    product.error = 'Aucune donnee';
+const submitForm = () => {
+  if(emptyStr(info.data.trim())){
+    info.error = 'Aucune donnee';
   }
   else {
-    product.error = manageError(product.data);
+    info.error = manageError(info.data);
   }
 
-  if(product.error === ''){
-    addNewProduct(product.data.trim());
+  if(info.error === ''){
+    addNewProduct(info.data.trim());
+    info.data = '';
   }
-
-  console.debug(`Submit data : ${product.error}`);
 
 }
 
@@ -66,16 +72,16 @@ const submitForm = async () => {
     <div class="form-group">
       <label>
         <input
-            :value="product.data"
-            @input="product.data = ($event.target as HTMLInputElement).value"
-            @change="changeInput(product.data)"
+            :value="info.data"
+            @input="info.data = ($event.target as HTMLInputElement).value"
+            @change="changeInput(info.data)"
             type="text"
             placeholder="Name"
         />
       </label>
       <button type="submit"></button>
     </div>
-    <p v-show="product.error" id="error">{{product.error}}</p>
+    <p v-show="info.error" id="error">{{info.error}}</p>
   </form>
 </template>
 
