@@ -1,0 +1,15 @@
+Vue;Composant;Parent;Props;Evenements
+MesProduitsHabituels;-;App;"";""
+MaListeDuJour;-;App;"";""
+ModifierMesProduitsHabituels;-;App;"";""
+-;Header;App;;
+-;List-product;"MesProduitsHabituels
+MaListeDuJour
+ModifierMesProduitsHabituels";"page: string
+products: ProductInterface[]";
+-;Form-product;ModifierMesProduitsHabituels;products: ProductInterface[];addProduct(input: string)
+-;Product;List-product;"page: string
+product: ProductInterface";"selectedProduct(ProductInterface)
+upProductUpdate(ProductInterface)
+downProductUpdate(ProductInterface)
+deleteProduct(ProductInterface)"
