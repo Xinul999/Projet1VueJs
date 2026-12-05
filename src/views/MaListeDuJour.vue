@@ -1,7 +1,5 @@
 <script setup lang="ts">
 import {useProductStore} from "@/stores/store.ts";
-import Product from "@/components/produit/Product.vue";
-import type {ProductInterface} from "@/types/ProductInterface.ts";
 import ListProduct from "@/components/produit/List-product.vue";
 
 const store = useProductStore()
@@ -17,8 +15,8 @@ const store = useProductStore()
 <style scoped>
 @media (width <= 48rem) {
   h2 {
-    margin-block: 1rem;
-    margin-inline: 0.8rem;
+    text-align: center;
+    margin-block-end: 1rem;
     font-size: 1.2rem;
     color: white;
   }
@@ -27,9 +25,10 @@ const store = useProductStore()
 
 @media (width > 48rem) {
   h2 {
+    text-align: center;
     font-size: 1.4rem;
     color: white;
-    margin-block: 0.8rem;
+    margin-block-end: 0.6rem;
   }
 
 }

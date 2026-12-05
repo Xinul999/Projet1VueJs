@@ -1,12 +1,13 @@
 @media (width <= 48rem) {
     form {
-        --size-min: 2.2rem;
+        --size-min: 1.8rem;
         --size-container: 12rem;
 
         .form-group {
             display: flex;
             justify-content: space-between;
             gap: 1rem;
+            margin-block-end: 0.8rem;
 
             button {
                 display: flex;
@@ -67,14 +68,14 @@
 
 @media (width > 48rem) {
     form {
-        --size-min: 3rem;
+        --size-min: 2.2rem;
         --size-container: 16rem;
 
         .form-group {
             display: flex;
             justify-content: space-between;
             gap: 1rem;
-
+            margin-block-end: 0.8rem;
             button {
                 display: flex;
                 align-items: center;

@@ -24,6 +24,10 @@ const emptyStr = (input: string) => {
 const duplicateData = (input: string) => {
   return store.duplicateData(input);
 }
+
+const addNewProduct = (input: string) => {
+  store.addProduct(input);
+}
 const manageError = (input: string) => {
   if(nonumber(input)){
     return 'Pas de nombre';
@@ -42,10 +46,16 @@ const changeInput = (input: string) => {
 const submitForm = async () => {
   if(emptyStr(product.data.trim())){
     product.error = 'Aucune donnee';
-  }else{
+  }
+  else {
     product.error = manageError(product.data);
   }
-  console.log(`Submit data : ${product.error}`);
+
+  if(product.error === ''){
+    addNewProduct(product.data.trim());
+  }
+
+  console.debug(`Submit data : ${product.error}`);
 
 }
 

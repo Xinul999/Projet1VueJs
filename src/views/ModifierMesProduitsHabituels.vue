@@ -14,8 +14,8 @@ import ListProduct from "@/components/produit/List-product.vue";
 <style scoped>
 @media (width <= 48rem) {
   h2 {
-    margin-block: 1rem;
-    margin-inline: 0.8rem;
+    text-align: center;
+    margin-block-end: 0.8rem;
     font-size: 1.2rem;
     color: white;
   }
@@ -24,9 +24,10 @@ import ListProduct from "@/components/produit/List-product.vue";
 
 @media (width > 48rem) {
   h2 {
+    text-align: center;
     font-size: 1.4rem;
     color: white;
-    margin-block: 0.8rem;
+    margin-block-end: 0.6rem;
   }
 
 }
