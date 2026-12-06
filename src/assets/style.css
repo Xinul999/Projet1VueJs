@@ -2,6 +2,7 @@
     box-sizing: border-box;
     padding: 0;
     margin: 0;
+    font-family: system-ui, "Segoe UI", Roboto;
 }
 body{
     background-color: var(--color-bg);
