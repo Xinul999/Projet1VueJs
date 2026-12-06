@@ -85,6 +85,4 @@ const submitForm = () => {
   </form>
 </template>
 
-<style scoped src="./Form-product.css">
-
-</style>
+<style scoped src="./Form-product.css"></style>

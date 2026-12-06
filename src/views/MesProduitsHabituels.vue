@@ -14,24 +14,4 @@ const storeProduct = useProductStore();
   />
 </template>
 
-<style scoped>
-@media (width <= 48rem) {
-  h2 {
-    text-align: center;
-    margin-block-end: 0.8rem;
-    font-size: 1.2rem;
-    color: white;
-  }
-
-}
-
-@media (width > 48rem) {
-  h2 {
-    text-align: center;
-    font-size: 1.4rem;
-    color: white;
-    margin-block-end: 0.6rem;
-  }
-
-}
-</style>
+<style scoped src="../assets/style.css"></style>

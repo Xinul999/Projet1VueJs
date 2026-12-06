@@ -30,17 +30,15 @@
                     background-color: var(--color-bg);
                     border-top-left-radius: 0.5rem;
                     border-top-right-radius: 0.5rem;
+                    a {
+                        color: var(--color-secondary);
+                    }
                 }
 
                 a {
                     text-decoration: none;
                     font-size: 1rem;
-                    color: white;
-                }
-
-                a.router-link-active,
-                a.router-link-exact-active {
-                    color: var(--selected);
+                    color: var(--color-bg);
                 }
 
                 .desktop-hidden {
@@ -86,12 +84,15 @@
                 li:has(.router-link-exact-active) {
                     background-color: var(--color-bg);
                     border-radius: 0.5rem;
+                    a {
+                        color: var(--color-secondary);
+                    }
                 }
 
                 a {
                     text-decoration: none;
                     font-size: 1.2rem;
-                    color: white;
+                    color: var(--color-bg);
                 }
 
                 .mobile-hidden {

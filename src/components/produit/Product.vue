@@ -66,57 +66,50 @@ const emitEvent = defineEmits<{
 
 <style scoped>
 @media (width <= 48rem) {
-  h2 {
-    margin-block: 1rem;
-    margin-inline: 0.8rem;
-    font-size: 1.2rem;
-    color: white;
+    .commun-product-to-find,
+    .arrow-up,
+    .arrow-down,
+    .bin {
+      width: 1.5rem; /* 24 px*/
+      height: 1.5rem;
+      cursor: pointer;
+    }
+
+    .basket {
+      width: 1.875rem; /*30 px*/
+      height: 1.875rem;
+      color: rgba(0 0 0 / 100%);
+      cursor: pointer;
+    }
+
+    .arrow-up,
+    .arrow-down {
+      color: var(--color-primary);
+    }
+
+    .bin {
+      fill: rgba(255 100 100 / 100%);
+    }
+    .container-product {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 1.5rem;
+      position: relative;
+
+      &::after {
+        content: '';
+        position: absolute;
+        display: inline-block;
+        width: 100%;
+        height: 0.0625rem;
+        background-color: rgba(0 0 0 / 10%);
+        bottom: -0.1875rem; /* 3px */
+        margin-block: 0.1875rem;
+      }
   }
 
-  .commun-product-to-find,
-  .arrow-up,
-  .arrow-down,
-  .bin {
-    width: 1.5rem; /* 24 px*/
-    height: 1.5rem;
-    cursor: pointer;
-  }
 
-  .basket {
-    width: 1.875rem; /*30 px*/
-    height: 1.875rem;
-    color: rgba(255 255 255 / 40%);
-    cursor: pointer;
-  }
-
-  .arrow-up,
-  .arrow-down {
-    color: white;
-  }
-
-  .bin {
-    fill: rgba(255 100 100 / 100%);
-  }
-}
-
-.container-product {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  min-height: 1.5rem;
-  position: relative;
-
-  &::after {
-    content: '';
-    position: absolute;
-    display: inline-block;
-    width: 100%;
-    height: 1px;
-    background-color: rgba(255 255 255 / 40%);
-    bottom: -0.1875rem; /* 3px */
-
-    margin-block: 0.1875rem;
-  }
 
   .container-navigation {
     display: flex;
@@ -124,33 +117,28 @@ const emitEvent = defineEmits<{
   }
 
   a {
-    color: white;
+    color: var(--color-primary);
     min-height: 1rem;
   }
 
   .commun-product,
   .commun-product-to-find {
-    color: var(--selected);
+    color: var(--color-secondary);
   }
 
   .arrow-up,
   .arrow-down {
-    color: white;
+    color: var(--color-primary);
   }
 
   .bin {
     fill: rgba(255 100 100 / 100%);
   }
+
 }
 
 
 @media (width > 48rem) {
-  h2 {
-    font-size: 1.4rem;
-    color: white;
-    margin-block: 0.8rem;
-  }
-
   .commun-product-to-find,
   .arrow-up,
   .arrow-down,
@@ -163,16 +151,37 @@ const emitEvent = defineEmits<{
   .basket {
     width: 2.375rem; /*38 px*/
     height: 2.375rem;
-    color: rgba(255 255 255 / 40%);
+    color: rgba(0 0 0 / 100%);
     cursor: pointer;
   }
-
+  .commun-product,
+  .commun-product-to-find {
+    color: var(--color-secondary);
+  }
   .container-product {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
     min-height: 2rem;
+    position: relative;
 
+    &::after {
+      content: '';
+      position: absolute;
+      display: inline-block;
+      width: 100%;
+      height: 0.0625rem;
+      background-color: rgba(0 0 0 / 60%);
+      bottom: -0.1875rem; /* 3px */
+      margin-block: 0.1875rem;
+    }
     a {
       font-size: 1.2rem;
     }
+  }
+
+  .bin {
+    fill: rgba(255 100 100 / 100%);
   }
 }
 </style>
