@@ -15,8 +15,8 @@ const storeProduct = useProductStore()
   <list-product
       page="modifier"
       :products="storeProduct.getProducts"
-      @upProduct-update="product => storeProduct.upProduct(product.id)"
-      @downProduct-update="product => storeProduct.downProduct(product.id)"
+      @upProductUpdate="product => storeProduct.upProduct(product.id)"
+      @downProductUpdate="product => storeProduct.downProduct(product.id)"
       @deleteProduct="product => storeProduct.deleteProduct(product.id)"
   />
 </template>
