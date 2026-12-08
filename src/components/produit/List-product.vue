@@ -2,11 +2,20 @@
 import Product from "@/components/produit/Product.vue";
 import type {ProductInterface} from "@/types/ProductInterface.ts";
 
+/**
+ * Props : ProductInterface
+ * Gestion des produits pour verifier les doublons
+ * Comment : Passer le produit au composant produit
+ */
 const productData = defineProps<{
   page: string
   products: ProductInterface[]
 }>()
 
+/**
+ * Name : emitEvent
+ * Comment : Gestion des evenements utilisateur
+ */
 const emitEvent = defineEmits<{
   selectedProduct: [product: ProductInterface]
   upProductUpdate: [product: ProductInterface]

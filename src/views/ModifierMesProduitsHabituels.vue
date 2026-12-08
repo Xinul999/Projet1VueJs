@@ -2,7 +2,7 @@
 import FormProduct from "@/components/produit/Form-product.vue";
 import ListProduct from "@/components/produit/List-product.vue";
 import {useProductStore} from "@/stores/store.ts";
-
+/* Pour avoir acces aux produits permet de partager les produits dans l'application */
 const storeProduct = useProductStore()
 </script>
 

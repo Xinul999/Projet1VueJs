@@ -1,11 +1,19 @@
 <script setup lang="ts">
 import type {ProductInterface} from "@/types/ProductInterface.ts";
 
+/**
+ * Props : ProductInterface
+ * Comment : Véhicule les produits au enfants ainsi que le type de page
+ */
 const productData = defineProps<{
   page: string
   product: ProductInterface
 }>()
 
+/**
+ * Name : emitEvent
+ * Comment : Gestion des evenements utilisateur
+ */
 const emitEvent = defineEmits<{
   selectedProduct: [product: ProductInterface]
   upProductUpdate: [product: ProductInterface]

@@ -5,7 +5,10 @@ import MesProduitsHabituels from '../views/MesProduitsHabituels.vue'
 import MaListeDuJour from '../views/MaListeDuJour.vue'
 import ModifierMesProduitsHabituels from '../views/ModifierMesProduitsHabituels.vue'
 
-
+/**
+ * Name : route
+ * Comment : Routeur pour la gestion des pages
+ */
 const routes = [
     {
         path: '/',
@@ -24,6 +27,10 @@ const routes = [
     }
 ]
 
+/**
+ * Name : createRouter
+ * Comment : fonction pour utiliser le routeur avec ses routes
+ */
 export default createRouter({
     history: createWebHistory(),
     routes
