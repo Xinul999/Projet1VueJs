@@ -1,68 +1,67 @@
-@media (width <= 48rem) {
-    header{
-        color: white;
-        background-color: var(--color-secondary);
-        border-top-left-radius: 0.5rem;
-        border-top-right-radius: 0.5rem;
-        h1{
-            display: flex;
-            align-items: center;
-            font-size: 1.5rem;
-            gap: 1rem;
-            padding-block: 0.8rem;
-            margin-inline: 0.8rem;
-            svg{
-                width: 1.7rem;
-                height: 1.7rem;
-            }
-        }
-        nav {
-            ul {
-                display: flex;
-                justify-content: space-between;
-                margin-inline: 0.8rem;
 
-                li {
-                    padding: 0.65rem;
-                }
-                li:has(.router-link-active),
-                li:has(.router-link-exact-active) {
-                    background-color: var(--color-bg);
-                    border-top-left-radius: 0.5rem;
-                    border-top-right-radius: 0.5rem;
-                    a {
-                        color: var(--color-secondary);
-                    }
-                }
+header {
+    color: white;
+    background-color: var(--color-secondary);
+    border-top-left-radius: 0.5rem;
+    border-top-right-radius: 0.5rem;
+
+    h1 {
+        display: flex;
+        align-items: center;
+        font-size: 1.5rem;
+        gap: 1rem;
+        padding-block: 0.8rem;
+        margin-inline: 0.8rem;
+
+        svg {
+            width: 1.7rem;
+            height: 1.7rem;
+        }
+    }
+
+    nav {
+        ul {
+            display: flex;
+            justify-content: space-between;
+            margin-inline: 0.8rem;
+
+            li {
+                padding: 0.65rem;
+            }
+
+            li:has(.router-link-active),
+            li:has(.router-link-exact-active) {
+                background-color: var(--color-bg);
+                border-top-left-radius: 0.5rem;
+                border-top-right-radius: 0.5rem;
 
                 a {
-                    text-decoration: none;
-                    font-size: 1rem;
-                    color: var(--color-bg);
-                }
-
-                .desktop-hidden {
-                    display: none;
+                    color: var(--color-secondary);
                 }
             }
-        }
 
+            a {
+                text-decoration: none;
+                font-size: 1rem;
+                color: var(--color-bg);
+            }
+
+            .desktop-hidden {
+                display: none;
+            }
+        }
     }
 
 }
+
 @media (width > 48rem) {
     header {
         color: white;
         background-color: var(--color-secondary);
 
         h1 {
-            display: flex;
-            align-items: center;
             font-size: 1.8rem;
-            gap: 1rem;
-            padding-block: 0.8rem;
-            margin-inline: 0.8rem;
-            svg{
+            svg {
                 width: 2.2rem;
                 height: 2.2rem;
             }
@@ -71,34 +70,23 @@
         nav {
             padding-block-end: 0.8rem;
 
-            ul {
-                display: flex;
-                justify-content: space-between;
-                margin-inline: 0.8rem;
-
-                li {
-                    padding: 0.65rem;
-                }
-
                 li:has(.router-link-active),
                 li:has(.router-link-exact-active) {
                     background-color: var(--color-bg);
                     border-radius: 0.5rem;
-                    a {
-                        color: var(--color-secondary);
-                    }
                 }
 
                 a {
-                    text-decoration: none;
-                    font-size: 1.2rem;
-                    color: var(--color-bg);
+                    span {
+                        font-size: 1.2rem;
+                    }
+
                 }
 
-                .mobile-hidden {
+                &.mobile-hidden {
                     display: none;
                 }
             }
         }
-    }
 }
+
