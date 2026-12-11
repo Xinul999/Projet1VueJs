@@ -5,7 +5,6 @@ import {useProductStore} from "@/stores/store.ts";
 /* Pour avoir acces aux produits permet de partager les produits dans l'application */
 const storeProduct = useProductStore()
 </script>
-
 <template>
   <h2>Modifier mes produits habituels</h2>
   <FormProduct
@@ -20,5 +19,4 @@ const storeProduct = useProductStore()
       @deleteProduct="product => storeProduct.deleteProduct(product.id)"
   />
 </template>
-
 <style scoped src="../assets/style.css"></style>

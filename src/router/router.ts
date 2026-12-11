@@ -1,6 +1,4 @@
 import {createRouter, createWebHistory} from 'vue-router'
-
-
 import MesProduitsHabituels from '../views/MesProduitsHabituels.vue'
 import MaListeDuJour from '../views/MaListeDuJour.vue'
 import ModifierMesProduitsHabituels from '../views/ModifierMesProduitsHabituels.vue'

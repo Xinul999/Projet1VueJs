@@ -3,7 +3,6 @@ import type {ProductInterface} from "@/types/ProductInterface.ts";
 import { defineStore } from 'pinia'
 
 export const useProductStore = defineStore("productsStore", {
-
     /**
      * Name : state
      * Comment : Initialise les produits pour l'applications
