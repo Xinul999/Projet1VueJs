@@ -2,32 +2,32 @@
 
 1. <u>Arborescence des fichiers modifiés</u>
 
-   +--- App.vue
-   +--- assets
-   |   +--- root.css
-   |   +--- style.css
-   +--- components
-   |   +--- header
-   |   |   +--- header.css
-   |   |   +--- Header.vue
-   |   +--- produit
-   |   |   +--- Form-product.css
-   |   |   +--- Form-product.vue
-   |   |   +--- List-product.vue
-   |   |   +--- Product.vue
-   +--- data
-   |   +--- data.json
-   +--- main.ts
-   +--- router
-   |   +--- router.ts
-   +--- stores
-   |   +--- store.ts
-   +--- types
-   |   +--- ProductInterface.ts
-   +--- views
-   |   +--- MaListeDuJour.vue
-   |   +--- MesProduitsHabituels.vue
-   |   +--- ModifierMesProduitsHabituels.vue
+   +--- App.vue<br>
+   +--- assets<br>
+   |&nbsp;&nbsp;&nbsp;+--- root.css<br>
+   |&nbsp;&nbsp;&nbsp;+--- style.css<br>
+   +--- components<br>
+   |&nbsp;&nbsp;&nbsp;+--- header<br>
+   |&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;+--- header.css<br>
+   |&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;+--- Header.vue<br>
+   |&nbsp;&nbsp;&nbsp;+--- produit<br>
+   |&nbsp;&nbsp;&nbsp;|   +--- Form-product.css<br>
+   |&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;+--- Form-product.vue<br>
+   |&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;+--- List-product.vue<br>
+   |&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;+--- Product.vue<br>
+   +--- data<br>
+   |&nbsp;&nbsp;&nbsp;+--- data.json<br>
+   +--- main.ts<br>
+   +--- router<br>
+   |&nbsp;&nbsp;&nbsp;+--- router.ts<br>
+   +--- stores<br>
+   |&nbsp;&nbsp;&nbsp;+--- store.ts<br>
+   +--- types<br>
+   |&nbsp;&nbsp;&nbsp;+--- ProductInterface.ts<br>
+   +--- views<br>
+   |&nbsp;&nbsp;&nbsp;+--- MaListeDuJour.vue<br>
+   |&nbsp;&nbsp;&nbsp;+--- MesProduitsHabituels.vue<br>
+   |&nbsp;&nbsp;&nbsp;+--- ModifierMesProduitsHabituels.vue<br>
 
 2. <u>Listes des composants</u>
 
